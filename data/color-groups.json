@@ -1,0 +1,65 @@
+{
+  "brown": {
+    "label": "Tier-2 Rising",
+    "hex": "#6D3B1A",
+    "light": "#A66338",
+    "text": "#FFFFFF",
+    "buildCost": 50
+  },
+  "lightblue": {
+    "label": "Royal Heritage",
+    "hex": "#0284C7",
+    "light": "#38BDF8",
+    "text": "#FFFFFF",
+    "buildCost": 50
+  },
+  "pink": {
+    "label": "Coastal Pearl",
+    "hex": "#DB2777",
+    "light": "#F472B6",
+    "text": "#FFFFFF",
+    "buildCost": 100
+  },
+  "orange": {
+    "label": "Heartland Bazaar",
+    "hex": "#EA580C",
+    "light": "#FB923C",
+    "text": "#FFFFFF",
+    "buildCost": 100
+  },
+  "red": {
+    "label": "Industrial Gem",
+    "hex": "#DC2626",
+    "light": "#F87171",
+    "text": "#FFFFFF",
+    "buildCost": 150
+  },
+  "yellow": {
+    "label": "Auto & Cyber",
+    "hex": "#EAB308",
+    "light": "#FACC15",
+    "text": "#1C0D06",
+    "buildCost": 150
+  },
+  "green": {
+    "label": "Silicon Hub",
+    "hex": "#15803D",
+    "light": "#4ADE80",
+    "text": "#FFFFFF",
+    "buildCost": 200
+  },
+  "purple": {
+    "label": "Dilli Durbar",
+    "hex": "#7E22CE",
+    "light": "#C084FC",
+    "text": "#FFFFFF",
+    "buildCost": 200
+  },
+  "darkblue": {
+    "label": "Maximum Mumbai",
+    "hex": "#1E3A8A",
+    "light": "#60A5FA",
+    "text": "#FFFFFF",
+    "buildCost": 250
+  }
+}
