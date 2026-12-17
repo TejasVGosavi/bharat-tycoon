@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharat Tycoon — Dalal Street to Dilli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout-board.css" />
+  <link rel="stylesheet" href="styles/components-jharokha.css" />
+  <link rel="stylesheet" href="styles/components-tokens.css" />
+  <link rel="stylesheet" href="styles/print-studio.css" />
+</head>
+<body>
+  <div class="table-decor" aria-hidden="true" id="table-decor"></div>
+
+  <header class="topbar no-print">
+    <div class="brand">
+      <div class="brand-crest" id="brand-crest"></div>
+      <div>
+        <h1>BHARAT TYCOON</h1>
+        <p>Dalal Street to Dilli</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist" id="main-tabs">
+      <button class="tab on" data-tab="play">🎲 Play</button>
+      <button class="tab" data-tab="deeds">🏛️ Deeds</button>
+      <button class="tab" data-tab="cards">🃏 Cards</button>
+      <button class="tab" data-tab="currency">💵 Currency</button>
+      <button class="tab" data-tab="desk">🖊️ Banker Desk</button>
+      <button class="tab" data-tab="editor">⚙️ Customize</button>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" data-ui="rules" title="Rules">📖</button>
+      <button class="icon-btn" data-ui="sound" id="btn-sound" title="Sound">🔊</button>
+      <button class="icon-btn" data-ui="settings" title="Settings">⚙️</button>
+      <button class="btn gold sm" data-ui="newgame">New Game</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-play" class="view on">
+      <div class="play-grid">
+        <div class="board-col">
+          <div class="board-wrap" id="board-wrap"></div>
+        </div>
+        <aside class="side-col no-print" id="side-col"></aside>
+      </div>
+    </section>
+    <section id="view-deeds" class="view"></section>
+    <section id="view-cards" class="view"></section>
+    <section id="view-currency" class="view"></section>
+    <section id="view-desk" class="view"></section>
+    <section id="view-editor" class="view"></section>
+  </main>
+
+  <div id="dlg-prompt" class="dlg-layer"></div>
+  <div id="dlg-user" class="dlg-layer"></div>
+  <div id="dlg-confirm" class="dlg-layer"></div>
+  <div id="fx" class="fx-layer" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <!-- data -->
+  <script src="data/config.js"></script>
+  <script src="data/spaces.js"></script>
+  <script src="data/cards.js"></script>
+  <!-- engine -->
+  <script src="src/core/util.js"></script>
+  <script src="src/core/rules.js"></script>
+  <script src="src/core/game.js"></script>
+  <script src="src/core/ai.js"></script>
+  <!-- ui -->
+  <script src="src/ui/art.js"></script>
+  <script src="src/ui/sfx.js"></script>
+  <script src="src/ui/board.js"></script>
+  <script src="src/ui/panels.js"></script>
+  <script src="src/ui/dialogs.js"></script>
+  <script src="src/ui/studio.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
